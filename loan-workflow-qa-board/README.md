@@ -3,7 +3,7 @@
 One page that shows a loan's nine workflow stages and their test cases as
 Pass, Fail, Blocked or Not run, and updates from a Selenium JUnit XML run.
 
-**State (2026-11-23):** board v4. The left navigation folds by section and searches every test, suite and stage. An API tests view shows the API specs in `content/api/`, builds new API tests from any example, and loads API JUnit results. The first project, SAH/SHA grants, holds 33 sample API tests on placeholder endpoints. Selenium tests are a skeleton with placeholder locators.
+**State (2026-11-23):** board v4. The left navigation folds by section and searches every test, suite and stage. An API tests view shows the API specs in `content/api/`, builds new API tests from any example, and loads API JUnit results. The first project, SAHSHA grants, holds 33 sample API tests on placeholder endpoints. Selenium tests are a skeleton with placeholder locators.
 
 ## Use
 ```bash

@@ -3,9 +3,9 @@
 Method log, newest entry first.
 
 ## 2026-11-23: board v4, API automation and a searchable navigation
-- Asked by: Brit Dunn, as an automation test engineer, for the SAH/SHA project restart on new infrastructure.
+- Asked by: Brit Dunn, as an automation test engineer, for the SAHSHA project restart on new infrastructure.
 - What: API tests live as data, one JSON file per project in content/api/. tools/api_engine.py runs them with the standard library: variables, saved values between tests, JSON checks, timing, PII patterns. tests/api turns each spec test into a pytest case named by its ID; a missing setting or an unreachable API skips as Blocked. The board gains an API tests view with a builder that starts from any test, and the navigation folds by section and searches everything.
-- Source: the SAHSHA Builder reference holds the process, statuses, rules and grant plans, but no API. The 33 SAH/SHA tests check those rules against placeholder endpoints until the new build publishes its API.
+- Source: the SAHSHA Builder reference holds the process, statuses, rules and grant plans, but no API. The 33 SAHSHA tests check those rules against placeholder endpoints until the new build publishes its API.
 - Rule: content/api/<project>.json is the one source for API tests; the gate validates every spec and runs the runner's unit tests.
 - Measured: 22 unit tests pass; 33 of 33 API tests pass against a throwaway mock API; a wrong credential fails and a down API blocks; 27 scripted browser checks pass.
 
